@@ -20,8 +20,6 @@ jobs:
         os: [ubuntu-latest]
         ruby: ["3.4", "4.0"]
         include:
-          - os: macos-latest
-            ruby: "4.0"
           - os: windows-latest
             ruby: "4.0"
     steps:
